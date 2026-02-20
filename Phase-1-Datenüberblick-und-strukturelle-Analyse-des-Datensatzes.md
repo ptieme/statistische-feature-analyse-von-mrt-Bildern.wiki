@@ -26,7 +26,7 @@ Die Analyse der Klassenverteilung zeigt, dass jede Klasse exakt gleich häufig v
 
 Zur Validierung der Bilddaten wurde exemplarisch ein einzelnes normalisiertes MRT-Bild visualisiert. Die Darstellung erfolgt in Graustufen, was dem medizinischen Standard für MRT-Bilder entspricht. Zur besseren Verständlichkeit wurden repräsentative MRT-Bilder aller Klassen dargestellt
 
-![bobo.png](uploads/873a020f9b97b5ce32bcd55c25503c7f/bobo.png){width="656" height="173"}
+
 
 Die Bilder Ziegen zunehmende Ventrikel Vergrößerung und Gewebeveränderungen bei steigender Demenzstufe.
 
